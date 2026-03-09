@@ -1,0 +1,14 @@
+{
+  "name": "opencode-lazy-plugins",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that hides ClaudeCode plugin commands from autocomplete and provides a /plugins command to access them on demand",
+  "main": "index.js",
+  "type": "module",
+  "keywords": ["opencode", "opencode-plugin", "oh-my-opencode"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mc01/oh-my-opencode-lazy-plugins.git"
+  },
+  "license": "MIT",
+  "files": ["index.js"]
+}
