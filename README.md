@@ -33,9 +33,11 @@ Or add to your opencode config manually:
 
 ```json
 {
-  "plugins": {
-    "opencode-lazy-plugins": {}
-  }
+  "plugin": [
+    ...,
+    "opencode-lazy-plugins@latest",
+    ...
+  ]
 }
 ```
 
